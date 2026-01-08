@@ -13,7 +13,7 @@ const ConfirmDeleteAccount = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `http://localhost:8127/api/auth/confirm-delete-account/${token}`
+          `https://backupbackendd.onrender.com/api/auth/confirm-delete-account/${token}`
         );
 
        if (response.status === 200) {

@@ -13,7 +13,7 @@ const DeleteAccount = () => {
 
     try {
       const response = await axios.post(
-        'http://localhost:8127/api/auth/deleteaccount',
+        'https://backupbackendd.onrender.com/api/auth/deleteaccount',
         { email, reason }
       );
       setMessage(response.data.message);
